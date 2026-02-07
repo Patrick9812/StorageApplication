@@ -1,0 +1,8 @@
+login:
+    path: /login
+    controller: App\Controller\UserController::login
+    methods: [GET, POST]
+
+panel:
+    path: /panel
+    controller: App\Controller\UserController::panel

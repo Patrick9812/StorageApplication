@@ -1,0 +1,5 @@
+GET http://localhost:8000/user/login
+Accept: text/html
+
+GET http://localhost:8000/user/panel
+Accept: text/html

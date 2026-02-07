@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+
+{% block title %}Hello UserController!
+{% endblock %}
+
+{% block body %}
+	<div class="example-wrapper">
+		Login
+		{{ form(form) }}
+			<a href="{{ path('app_admin_panel') }}">Powrót</a>
+		</div>
+	{% endblock %}

@@ -1,0 +1,12 @@
+login:
+    path: /login
+    controller: App\Controller\AdminController::login
+    methods: [GET, POST]
+
+panel:
+    path: /panel
+    controller: App\Controller\AdminController::panel
+
+create-new-user:
+    path: /panel/registerUser
+    controller: App\Controller\AdminController::registerUser
